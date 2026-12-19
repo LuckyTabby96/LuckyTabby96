@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey there, I'm LuckyTabby96 📷
 
-<!--
-**LuckyTabby96/LuckyTabby96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · Thai, Norwegian & a bit of Dutch
 
-Here are some ideas to get you started:
+> Test automation engineer | OCaml | digital art 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Curious about
+
+- Python
+- automation
+
+### Tech I use
+
+- Perl
+- Swift
+- PHP
+- Kotlin
+- JavaScript
+- C
+- Java & Kotlin
+
+### Beyond code
+
+- Loves retro computing and kayaking
+- Trying to keep the plants alive
+
+### Fun fact
+
+- ⚡ I still keep a TODO.txt.
